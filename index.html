@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Portfolio — Enhanced</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <video id="video-background" autoplay loop muted playsinline>
+    <source src="barsha.mp.mp4" type="video/mp4">
+  </video>
+
+  <!-- Scroll progress bar -->
+  <div id="progress-container"><div id="progress-bar"></div></div>
+
+  <header id="hero" class="hero">
+
+    <nav class="navbar container" role="navigation" aria-label="Main">
+      <div class="brand">
+        <a href="#hero" class="logo">Mine protfolio<span class="dot">.</span></a>
+      </div>
+
+      <button id="menu-button" class="menu-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle menu">☰</button>
+
+      <ul id="primary-navigation" class="nav-links" data-visible="false">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+
+    <div class="hero-content container">
+      <h1 class="headline">Hi, My name is Barsha GC. <span id="typewriter"></span></h1>
+      <p class="sub">Frontend developer building modern, accessible, and fast websites.</p>
+      <a class="cta" href="#projects">See My Work</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="container section">
+      <h2>About Me</h2>
+      <p> My name is Barsha gc. I am a student at herald college kathmandu currently studying at 3 semester.I craft responsive interfaces and delightful user experiences. I focus on accessibility, performance, and pragmatic design.</p>
+    </section>
+
+    <section id="skills" class="container section">
+      <h2>Skills</h2>
+      <div class="skills-grid" aria-hidden="false">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+        <div class="skill">Accessibility</div>
+        <div class="skill">Performance</div>
+      </div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2>Projects</h2>
+      <div class="projects-grid" id="projects-grid">
+        <article class="project-card">
+          <h3>Portfolio Template</h3>
+          <p>Responsive portfolio built with HTML, CSS Grid and JS. Includes smooth scrolling and enhancements.</p>
+          <a class="btn" href="#">View</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Task Planner App</h3>
+          <p>A lightweight task manager demo using localStorage and accessible forms.</p>
+          <a class="btn" href="#">View</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Weather UI</h3>
+          <p>Small UI consuming a weather API to show current conditions and forecasts.</p>
+          <a class="btn" href="#">View</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+  <h2>Contact</h2>
+
+  <div class="contact-container">
+    <form id="contact-form">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Enter your name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email">
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+      <p id="form-message"></p>
+    </form>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Barsha GC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
